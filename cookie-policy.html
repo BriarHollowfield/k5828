@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Використання cookie-файлів</title>
+  <!-- k579 / cookies -->
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --pane-a: #0e1626;
+      --pane-b: #1d2940;
+      --pane-text: #ccd6e4;
+      --pane-head: #f2f6fb;
+      --pane-link: #4cc0f0;
+      --grid-line: #2c3d56;
+      --grid-head: #1d2940;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --pane-a: #fafbfd;
+        --pane-b: #e9edf3;
+        --pane-text: #35465e;
+        --pane-head: #16233a;
+        --pane-link: #067cc4;
+        --grid-line: #ccd6e4;
+        --grid-head: #e3e8ef;
+      }
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(180deg, var(--pane-a) 0%, var(--pane-b) 100%);
+      color: var(--pane-text);
+      min-height: 100vh;
+      min-height: 100dvh;
+      line-height: 1.65;
+    }
+    .cookie-sheet { max-width: 700px; margin: 0 auto; padding: 44px 22px 60px; }
+    h1 { color: var(--pane-head); font-size: 28px; margin-bottom: 22px; }
+    h2 { color: var(--pane-head); font-size: 19px; margin: 30px 0 10px; }
+    p, td { font-size: 15px; margin-bottom: 12px; }
+    table { border-collapse: collapse; width: 100%; margin: 14px 0 24px; }
+    th, td { border: 1px solid var(--grid-line); padding: 9px 11px; text-align: left; font-size: 14px; }
+    th { color: var(--pane-head); background: var(--grid-head); }
+    a { color: var(--pane-link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .cookie-back { display: inline-block; margin-top: 34px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="cookie-sheet">
+    <h1>Використання cookie-файлів</h1>
+
+    <p>Cookies — це маленькі текстові записи, які браузер зберігає під час відвідування сайту. Ми вдаємося до них економно: тільки щоб сторінка працювала коректно та щоб збирати знеособлену статистику.</p>
+
+    <h2>Які саме cookies задіюються</h2>
+    <table>
+      <tr><th>Тип</th><th>Призначення</th></tr>
+      <tr><td>Технічно необхідні</td><td>Відповідають за базову роботу сторінки. Вимкнути їх неможливо без втрати працездатності сайту.</td></tr>
+      <tr><td>Аналітичні</td><td>Знеособлена статистика візитів: кількість переходів, тип пристрою. Потрібні, щоб розуміти результативність сторінки.</td></tr>
+      <tr><td>Facebook Pixel (Meta)</td><td>Рекламно-аналітичні cookies від Meta: підрахунок ефективності кампаній, знеособлена статистика дій на сайті, ремаркетинг.</td></tr>
+    </table>
+
+    <h2>Керування cookies</h2>
+    <p>Заблокувати чи стерти cookies можна у параметрах вашого браузера (розділ «Конфіденційність» / «Privacy»). На головну функцію сайту — перехід за кнопкою в Telegram — це жодним чином не вплине.</p>
+
+    <h2>Facebook Pixel (Meta)</h2>
+    <p>Для вимірювання віддачі від реклами сайт використовує Facebook Pixel — рішення від Meta. Воно розміщує рекламно-аналітичні cookies і записує знеособлені відомості про дії відвідувача: перегляд сторінок, кліки по кнопках, тип пристрою.</p>
+    <p>Робота з цими даними відбувається згідно з <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">Політикою конфіденційності Meta</a>. Відстеження відключається у налаштуваннях браузера або профілю Facebook.</p>
+
+    <h2>Cookies сторонніх сервісів</h2>
+    <p>Зовнішні платформи (насамперед Facebook Pixel від Meta і Telegram) здатні встановлювати власні cookies та обробляти інформацію за власними правилами. Доступу до цих файлів у нас немає, керувати ними ми не можемо.</p>
+
+    <a class="cookie-back" href="index.html">← На головну</a>
+  </div>
+</body>
+</html>
